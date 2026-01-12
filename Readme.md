@@ -8,14 +8,14 @@ GANs work by training two neural networks together:
 Over time, both networks improve, resulting in higher-quality generated images.
 ## Dataset
 The model is trained using the CIFAR-10 dataset, which contains:
-60,000 color images (32×32 pixels)
+60,000 color images (64×64 pixels)
 10 classes: airplane, automobile, bird, cat, deer, dog, frog, horse, ship, and truck
 50,000 training images and 10,000 test images
 CIFAR-10 is commonly used for benchmarking image generation and classification models.
 ## Model Architecture
 ### Generator
 * Takes random noise as input
-* Uses deep neural layers to generate 32×32 RGB images
+* Uses deep neural layers to generate 64×64 RGB images
 ### Discriminator
 * Receives real or generated images
 * Outputs a probability indicating whether the image is real or fake
