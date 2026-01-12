@@ -1,0 +1,19 @@
+## Python
+__pycache__/
+*.pyc
+
+# Virtual env
+ganv-env/
+
+# Datasets
+data/
+*.tar.gz
+*.zip
+
+# Models
+*.pth
+*.ckpt
+ Datasets
+data/
+*.tar.gz
+

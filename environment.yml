@@ -1,0 +1,16 @@
+name: ganv-env
+channels:
+  - conda-forage
+  - defaults
+dependencies:
+  - python=3.10
+  - numpy
+  - matplotlib
+  - jupyterlab
+  - ipykernel
+  - notebook
+  - pip
+  - pip:
+       - torch
+       - torchvision
+       - tqdm
